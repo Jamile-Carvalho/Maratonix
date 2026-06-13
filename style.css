@@ -4,6 +4,34 @@
     box-sizing: border-box;
 }
 
+@media(max-width: 600px){
+    
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .topo p{
+        font-size: 15px;
+    }
+
+    .container{
+        padding: 16px;
+        margin-top: 120px;
+    }
+
+    .dados{
+        flex-direction: column;
+    }
+
+    input{
+        width: 100%;
+    }
+
+    button{
+        width: 100%;
+    }
+}
+
 .topo{
     position: fixed;
     top: 0;
@@ -33,7 +61,6 @@ body{
     background-image: url(fotofundo.png);
     background-size:cover;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: linear-gradient(135deg,#EE204D 0%,#8D021F 100%);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -42,7 +69,7 @@ body{
 }
 
 .container {
-    background: #8D021F;
+    background: #670218;
     padding: 40px;
     border-radius: 15px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
@@ -92,7 +119,7 @@ select:focus {
 
 button {
     padding: 12px 25px;
-    background: #cba005;
+    background: #b18c05;
     color: white;
     border: none;
     border-radius: 8px;
